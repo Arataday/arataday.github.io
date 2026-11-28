@@ -1,0 +1,1 @@
+CREATE TABLE tes (id INT);
